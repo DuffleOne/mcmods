@@ -1921,6 +1921,10 @@
     "maxWaterDepth": 15,
     "implosionChance": 0.6
   },
+  "bards_rpg:music_stand": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3497237
+  },
   "bellsandwhistles:andesite_bogie_steps": {
     "maxWaterDepth": 39,
     "implosionChance": 0.5463528
@@ -46353,6 +46357,18 @@
     "maxWaterDepth": 44,
     "implosionChance": 0.36137056
   },
+  "jewelry:deepslate_gem_vein": {
+    "maxWaterDepth": 83,
+    "implosionChance": 0.23637056
+  },
+  "jewelry:gem_vein": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "jewelry:jewelers_kit": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3497237
+  },
   "landsoficaria:aeternae_skull": {
     "maxWaterDepth": 44,
     "implosionChance": 0.4806853
@@ -53904,6 +53920,10 @@
   "offroad:wheel_mount": {
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
+  },
+  "paladins:monk_workbench": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.5
   },
   "rechiseled:acacia_planks_beams": {
     "maxWaterDepth": 44,
@@ -69381,6 +69401,14 @@
     "maxWaterDepth": 28,
     "implosionChance": 0.55876356
   },
+  "rogues:arms_workbench": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3497237
+  },
+  "runes:crafting_altar": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.5
+  },
   "simplyswords:runic_forge": {
     "maxWaterDepth": 77,
     "implosionChance": 0.27459225
@@ -70056,6 +70084,10 @@
   "sliceanddice:sprinkler": {
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
+  },
+  "spell_engine:spell_binding": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.4
   },
   "struts:girder_strut_structure": {
     "maxWaterDepth": 85,
