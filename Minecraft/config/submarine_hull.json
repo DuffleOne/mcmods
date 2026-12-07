@@ -989,6 +989,10 @@
     "maxWaterDepth": 55,
     "implosionChance": 0.4113399
   },
+  "archers:archers_workbench": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3497237
+  },
   "ars_additions:archwood_chain": {
     "maxWaterDepth": 68,
     "implosionChance": 0.15540898

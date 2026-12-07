@@ -18,6 +18,10 @@
     "rpg_series:loot_tier/tier_4_armors": [],
     "rpg_series:loot_tier/tier_5_armors": [],
     "rpg_series:loot_tier/tier_3_armors": [
+      "archers:netherite_ranger_armor_head",
+      "archers:netherite_ranger_armor_chest",
+      "archers:netherite_ranger_armor_legs",
+      "archers:netherite_ranger_armor_feet",
       "paladins:netherite_crusader_armor_head",
       "paladins:netherite_crusader_armor_chest",
       "paladins:netherite_crusader_armor_legs",
@@ -80,6 +84,10 @@
       "jewelry:copper_ring"
     ],
     "rpg_series:loot_tier/tier_1_armors": [
+      "archers:archer_armor_head",
+      "archers:archer_armor_chest",
+      "archers:archer_armor_legs",
+      "archers:archer_armor_feet",
       "paladins:paladin_armor_head",
       "paladins:paladin_armor_chest",
       "paladins:paladin_armor_legs",
@@ -114,6 +122,8 @@
       "elemental_wizards_rpg:elemental_feet"
     ],
     "rpg_series:loot_tier/tier_1_weapons": [
+      "archers:iron_spear",
+      "archers:composite_longbow",
       "paladins:iron_claymore",
       "paladins:iron_great_hammer",
       "paladins:iron_mace",
@@ -132,12 +142,28 @@
       "elemental_wizards_rpg:staff_elemental"
     ],
     "rpg_series:archetype/ranged_damage_weapon": [
+      "archers:mechanic_shortbow",
+      "archers:netherite_shortbow",
+      "archers:composite_longbow",
+      "archers:royal_longbow",
+      "archers:netherite_longbow",
+      "archers:aether_longbow",
+      "archers:rapid_crossbow",
+      "archers:netherite_rapid_crossbow",
+      "archers:aether_rapid_crossbow",
       "bards_rpg:harp_crossbow",
       "bards_rpg:diamond_harp_crossbow",
       "bards_rpg:netherite_harp_crossbow",
-      "bards_rpg:aether_harp_crossbow"
+      "bards_rpg:aether_harp_crossbow",
+      "archers:heavy_crossbow",
+      "archers:netherite_heavy_crossbow",
+      "archers:aether_heavy_crossbow"
     ],
     "rpg_series:loot_tier/tier_2_armors": [
+      "archers:ranger_armor_head",
+      "archers:ranger_armor_chest",
+      "archers:ranger_armor_legs",
+      "archers:ranger_armor_feet",
       "paladins:crusader_armor_head",
       "paladins:crusader_armor_chest",
       "paladins:crusader_armor_legs",
@@ -188,6 +214,7 @@
       "elemental_wizards_rpg:wind_feet"
     ],
     "rpg_series:loot_tier/tier_0_weapons": [
+      "archers:flint_spear",
       "paladins:stone_claymore",
       "paladins:wooden_great_hammer",
       "paladins:stone_great_hammer",
@@ -287,6 +314,12 @@
       "paladins:diamond_great_hammer",
       "paladins:netherite_great_hammer",
       "paladins:aether_great_hammer",
+      "archers:flint_spear",
+      "archers:iron_spear",
+      "archers:golden_spear",
+      "archers:diamond_spear",
+      "archers:netherite_spear",
+      "archers:aether_spear",
       "rogues:flint_dagger",
       "rogues:iron_dagger",
       "rogues:golden_dagger",
@@ -386,6 +419,10 @@
       "minecraft:music_disc_5"
     ],
     "rpg_series:loot_theme/aether": [
+      "archers:aether_spear",
+      "archers:aether_heavy_crossbow",
+      "archers:aether_rapid_crossbow",
+      "archers:aether_longbow",
       "paladins:aether_holy_staff",
       "paladins:aether_claymore",
       "paladins:aether_great_hammer",
@@ -421,6 +458,11 @@
     "rpg_series:loot_theme/dragon": [],
     "rpg_series:loot_tier/tier_1_relics": [],
     "rpg_series:loot_tier/tier_2_weapons": [
+      "archers:diamond_spear",
+      "archers:royal_longbow",
+      "archers:heavy_crossbow",
+      "archers:mechanic_shortbow",
+      "archers:rapid_crossbow",
       "paladins:diamond_claymore",
       "paladins:diamond_great_hammer",
       "paladins:diamond_mace",
@@ -450,6 +492,11 @@
       "elemental_wizards_rpg:staff_wind"
     ],
     "rpg_series:loot_tier/tier_3_weapons": [
+      "archers:netherite_spear",
+      "archers:netherite_rapid_crossbow",
+      "archers:netherite_heavy_crossbow",
+      "archers:netherite_shortbow",
+      "archers:netherite_longbow",
       "paladins:netherite_claymore",
       "paladins:netherite_great_hammer",
       "paladins:netherite_mace",
@@ -492,6 +539,7 @@
       "minecraft:netherite_boots"
     ],
     "rpg_series:loot_theme/golden_weapon": [
+      "archers:golden_spear",
       "paladins:golden_claymore",
       "paladins:golden_great_hammer",
       "paladins:golden_mace",
